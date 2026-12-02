@@ -487,11 +487,72 @@ a:hover {
 
 
 
+/* ================================
+   PROMO BANNER (homepage)
+================================ */
+:root { --banner-h: 40px; }
+
+.promo-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--banner-h);
+  z-index: 1001; /* above the navbar (1000) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 2.5rem;
+  background:var(--cta-bg);
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.promo-banner-link,
+.promo-banner-link:hover {
+  color: #FFFFFF;
+}
+
+.promo-banner-link strong {
+  letter-spacing: 0.04em;
+}
+
+.promo-banner-link:hover strong {
+  text-decoration: underline;
+}
+
+.promo-short { display: none; }
+
+.promo-banner .promo-banner-close {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  color: #FFFFFF;
+  box-shadow: none;
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 0.1rem 0.5rem;
+  border-radius: 4px;
+}
+
+.promo-banner .promo-banner-close:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-50%);
+  box-shadow: none;
+}
+
+/* Push the fixed navbar down only while the banner is showing */
+body.has-banner .navbar {
+  top: var(--banner-h);
+}
+
 
 
 /* Navbar */
-
-
 
 .navbar {
   position: fixed;              /* ✅ stays at top while scrolling */
@@ -872,6 +933,60 @@ h1.fade-up {
   height: 2rem;         /* adjust space size */
  /*  background: #DED7DF;     */
 }
+
+
+
+
+/* ================================
+   HOMEPAGE: NEW IN SHOP
+================================ */
+.new-in-shop {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.new-in-shop h2 {
+  font-size: 2.2rem;
+  margin-bottom: 2.5rem;
+}
+
+.new-in-shop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 1.5rem;
+  align-items: start;
+}
+
+.shop-card {
+  display: block;
+  text-align: left;
+}
+
+.shop-card img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.shop-card:hover img {
+  transform: scale(1.03);
+  filter: brightness(0.9);
+}
+
+.shop-card-info {
+  padding-top: 0.9rem;
+}
+
+.new-in-shop-cta {
+  margin-top: 3rem;
+}
+
+
+
+
+
 
 
 
@@ -1621,83 +1736,6 @@ align-items: flex-start;
 
 
 
-/* Services Section
-
-.about-details {
-  padding: 0 2rem 4rem 2rem;
-  margin-bottom: 10rem;
-  background: #DED7DF;
-}
-
-.about-details h2 {
-  font-family: 'Sora', sans-serif;
-  font-size: 2rem;
-  margin-bottom: 2rem;
-  color: #2A260A;
-}
-
-.detail-items {
-  display: grid;
-  grid-template-columns: auto auto auto auto;
-  gap: 2rem;
-}
-
-.detail-item {
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  overflow: hidden;
-}
-
-.detail-title {
-  width: 100%;
-  text-align: left;
-  padding: 1.5rem;
-  background: #e5e0e6;
-  font-family: 'Inter', sans-serif;
-  font-size: 1.75rem;
-  color: #2A260A;
-  border: none;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-}
-
-.detail-title .icon {
-  display: inline-block;
-  width: 2rem;
-  height: 2rem;
-  margin-right: 1rem;
-  background-color: #2A260A;
-  color: #fff;
-  font-family: 'Inter', sans-serif;
-  font-size: 1rem;
-  text-align: center;
-  line-height: 2rem;
-  border-radius: 50%;
-}
-
-.detail-content {
-  max-height: 0;
-  transition: max-height 0.4s ease;
-  padding: 0 1.5rem;
-  background: #fff;
-}
-
-.detail-content p {
-  padding: 1.5rem 0;
-  margin: 0;
-  font-size: 1.4rem;
-  line-height: 1.7;
-  color: #4a4329;
-}
-
-.detail-item.open .detail-content {
-  max-height: 500px; 
-}
-.detail-item.open .detail-title {
-  background: #ddd;
-} */
-
 
 /* Process/Services Section*/
 
@@ -2028,6 +2066,7 @@ padding: 5rem 0;
       color: var(--text-color);
       opacity: 0.75;
     }
+    
     .buy-btn {
       background-color: #fed183;
       color: #1F2933;
@@ -2044,6 +2083,15 @@ padding: 5rem 0;
     }
 
 
+    a.buy-btn {
+  display: inline-block;
+  text-decoration: none;
+}
+
+a.buy-btn:hover {
+  color: #1F2933;           /* stops the global link hover turning the text green */
+  transform: translateY(-2px);
+}
 
 
 
@@ -2542,6 +2590,13 @@ padding-top: 0;
 }
 
 
+
+  .new-in-shop-grid { 
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
+
+
   /* Project Overview Page */
   .project-overview .project-grid {
     display: flex;
@@ -2673,6 +2728,10 @@ padding-top: 0;
   background-image: url("../images/hero-mobile.webp");  
 }*/
 
+  /* Banner */
+  :root { --banner-h: 36px; }
+  .promo-banner { font-size: 0.8rem; padding: 0 2.25rem; }
+  .promo-short { display: inline; }
 
 
   /* Navbar */
@@ -2743,6 +2802,19 @@ padding-top: 0;
   }
 
  
+
+  .new-in-shop { 
+    padding: 2rem 1rem; 
+  }
+  .new-in-shop h2 { 
+    font-size: 1.8rem; 
+  }
+  .new-in-shop-grid { 
+    grid-template-columns: 1fr; 
+  }
+
+
+
 
   /* Storytelling - disable horizontal scroll */
   .storytelling {
