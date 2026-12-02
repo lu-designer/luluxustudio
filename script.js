@@ -222,6 +222,25 @@ window.addEventListener('resize', setMobileVH);
 
 
 
+// Promo banner dismiss (remembered for this browser session)
+(function () {
+  const banner = document.getElementById('promo-banner');
+  if (!banner) return;
+
+  const hide = () => {
+    banner.remove();
+    document.body.classList.remove('has-banner');
+  };
+
+  let dismissed = false;
+  try { dismissed = sessionStorage.getItem('promoDismissed') === '1'; } catch (e) {}
+  if (dismissed) hide();
+
+  banner.querySelector('.promo-banner-close').addEventListener('click', () => {
+    try { sessionStorage.setItem('promoDismissed', '1'); } catch (e) {}
+    hide();
+  });
+})();
 
 
 

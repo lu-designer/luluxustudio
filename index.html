@@ -16,15 +16,14 @@
   <link rel="icon" href="/images/browser_icon.webp" type="image/png">
 
 </head>
-<body>
+<body class="has-banner">
 
 
-
-<!-- 🎵 Background Ambient Audio 
-<audio id="ambient-audio" loop>
-  <source  src="audio/ambient-loop.mp3" type="audio/mpeg">
-</audio>-->
-
+  <!-- Christmas promo banner -->
+  <div class="promo-banner" id="promo-banner">
+      🎄 <span class="promo-long"> Shop Christmas Season 10% off with code: MERRYCHRISTMAS10</span>🎄
+    <button type="button" class="promo-banner-close" aria-label="Dismiss banner">&times;</button>
+  </div>
 
   <!-- Navbar -->
  <header class="navbar">
@@ -35,11 +34,10 @@
 
 <nav>
     <ul class="navUl">
+      <li><a href="shop.html">Shop</a></li>
       <li><a href="illustration.html">Illustration</a></li>
-            <li><a href="illustration-for-business.html">Portfolio</a></li>
-
+      <li><a href="illustration-for-business.html">Portfolio</a></li>
       <li><a href="about.html">About</a></li>
-
       <li><a href="contact.html">Contact</a></li>
       <!-- OLD toggle button 
 <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
@@ -76,7 +74,70 @@
 </section>
 
 
-  <!--<section class="spacer"></section>-->
+<section class="spacer"></section>
+
+
+
+  <!-- New in Shop -->
+  <section class="new-in-shop reveal">
+    <h2>✦ New in Shop ✦</h2>
+
+    <div class="new-in-shop-grid">
+
+      <a href="product.html?item=mushroom-cats" class="shop-card">
+        <img src="images/mushroom_cats.webp" alt="Mushroom Cats Art Print">
+        <div class="shop-card-info">
+          <h3 class="product-name">Mushroom Cats Art Print</h3>
+          <p class="product-price">From $35.00</p>
+        </div>
+      </a>
+
+      <a href="product.html?item=kid-cat-mushroom-snail" class="shop-card">
+        <img src="images/kid_cat_mushroom_snail.webp" alt="Forest Friends Art Print">
+        <div class="shop-card-info">
+          <h3 class="product-name">Forest Friends Art Print</h3>
+          <p class="product-price">From $35.00</p>
+        </div>
+      </a>
+
+      <a href="product.html?item=blue-dream" class="shop-card">
+        <img src="images/blue_dream.webp" alt="Blue Dream Art Print">
+        <div class="shop-card-info">
+          <h3 class="product-name">Blue Dream Art Print</h3>
+          <p class="product-price">From $35.00</p>
+        </div>
+      </a>
+
+      <a href="product.html?item=horse-lady-by-the-lake" class="shop-card">
+        <img src="images/horse_lady_lake.webp" alt="Sunset at Xuan Huong Lake Art Print">
+        <div class="shop-card-info">
+          <h3 class="product-name">Sunset at Xuan Huong Lake</h3>
+          <p class="product-price">From $35.00</p>
+        </div>
+      </a>
+
+      <a href="product.html?item=mushroom-forest-cats-bookmarks" class="shop-card">
+        <img src="images/bookmark_mushroom_cats.webp" alt="Mushroom Forest Cats Bookmark Set">
+        <div class="shop-card-info">
+          <h3 class="product-name">Mushroom Forest Cats Bookmark Set</h3>
+          <p class="product-price">$32.00</p>
+        </div>
+      </a>
+
+      <a href="product.html?item=mystery-bookmark-set" class="shop-card">
+        <img src="images/bookmark_mystery_set.webp" alt="Mystery Bookmark Set">
+        <div class="shop-card-info">
+          <h3 class="product-name">Mystery Bookmark Set</h3>
+          <p class="product-price">$32.00</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="new-in-shop-cta">
+      <a href="shop.html" class="btn secondary">View More</a>
+    </div>
+  </section>
+
 
   <!-- Intro Section -->
   <section class="about-intro reveal">
@@ -145,7 +206,7 @@
  <!--<section class="spacer"></section>-->
   
 
-   <!-- Intro Section -->
+   <!-- Custom Painting Intro Section -->
   <section class="about-intro reveal">
  
 
@@ -192,6 +253,7 @@
     <!-- Footer -->
   <footer>
     <nav class="footer-nav navUl">
+      <a href="shop.html">Shop</a>
       <a href="illustration.html">Illustration</a>
       <a href="illustration-for-business.html">Portfolio</a>
       <a href="about.html">About</a>
@@ -268,7 +330,6 @@ toggleButton.addEventListener('click', () => {
     localStorage.setItem('theme', 'light');
   }
 });
-
 
 
 
