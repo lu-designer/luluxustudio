@@ -242,7 +242,63 @@ window.addEventListener('resize', setMobileVH);
   });
 })();
 
+/*** 🍔 Mobile hamburger menu ***/
+(function () {
+  const navbar = document.querySelector('.navbar');
+  const nav = navbar && navbar.querySelector('nav');
+  const list = nav && nav.querySelector('.navUl');
+  if (!list) return;
 
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'nav-toggle';
+  btn.setAttribute('aria-label', 'Open menu');
+  btn.setAttribute('aria-expanded', 'false');
+  btn.setAttribute('aria-controls', 'nav-menu');
+  btn.innerHTML = '<span class="nav-toggle-bars"></span>';
+  list.id = 'nav-menu';
+  nav.insertBefore(btn, list);
+  navbar.classList.add('nav-ready');
+
+  const setOpen = open => {
+    navbar.classList.toggle('nav-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  };
+
+  btn.addEventListener('click', () => setOpen(!navbar.classList.contains('nav-open')));
+  document.addEventListener('click', e => { if (!navbar.contains(e.target)) setOpen(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 768) setOpen(false); });
+})();
+
+/*** 🎄 Promo banner: dismiss + measure its real height ***/
+(function () {
+  const banner = document.getElementById('promo-banner');
+  if (!banner) return;
+
+  const hide = () => {
+    banner.remove();
+    document.body.classList.remove('has-banner');
+    document.documentElement.style.removeProperty('--banner-h');
+  };
+
+  let dismissed = false;
+  try { dismissed = sessionStorage.getItem('promoDismissed') === '1'; } catch (e) {}
+  if (dismissed) { hide(); return; }
+
+  document.body.classList.add('has-banner');
+
+  const setH = () => document.documentElement.style.setProperty('--banner-h', banner.offsetHeight + 'px');
+  setH();
+  window.addEventListener('resize', setH);
+  if ('ResizeObserver' in window) new ResizeObserver(setH).observe(banner);
+
+  banner.querySelector('.promo-banner-close').addEventListener('click', () => {
+    try { sessionStorage.setItem('promoDismissed', '1'); } catch (e) {}
+    hide();
+  });
+})();
 
 
   });
