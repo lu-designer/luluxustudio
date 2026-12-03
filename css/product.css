@@ -53,7 +53,7 @@ a.buy-btn:hover { color: #1F2933; transform: translateY(-2px); }
   .product-page { grid-template-columns: 1fr; padding: 8rem 1.25rem 3rem; gap: 2rem; }
 }
 @media (max-width: 768px) {
-  .product-page { padding-top: 10rem; }
+  .product-page { padding-top: 1.5rem; }
   .gallery { grid-template-columns: 1fr; }
   .thumbs { flex-direction: row; order: 2; }
 }
