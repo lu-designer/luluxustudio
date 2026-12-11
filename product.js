@@ -3,6 +3,30 @@
    sold:  set to true when a print sells (shows "Sold", disables the button)
    images: first image is the main one; add wall mockups / photoshoot shots after it */
 const PRODUCTS = {
+
+    'feeding': {
+    name: 'Feeding Original Artwork', type: 'print', blurb: '',
+    images: [
+      'images/hero.webp',
+      'images/birds.webp', 
+      'images/birds_portrait.webp'
+      
+    ],
+    sizes: { A4: { price: 220, link: 'https://buy.stripe.com/cNibJ17jQ4gL395eC9fjG0b', sold: false, stock: 1 } }
+  },
+
+
+     'forest-walk': {
+    name: 'Forest Walk Original Artwork', type: 'print', blurb: '',
+    images: [
+      'images/wellington_sunset1.webp',
+      'images/wellington_sunset2.webp', 
+      'images/wellington_sunset3.webp'
+      
+    ],
+    sizes: { A4: { price: 220, link: 'https://buy.stripe.com/8x29AT33A3cH7plcu1fjG0c', sold: false, stock: 1 } }
+  },
+
   'mushroom-cats': {
     name: 'Mushroom Cats Art Print', type: 'print', blurb: '',
     images: [
