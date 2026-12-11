@@ -5,25 +5,29 @@
 const PRODUCTS = {
 
     'feeding': {
-    name: 'Feeding Original Artwork', type: 'print', blurb: '',
+    name: 'Feeding Original Artwork', type: 'original', 
+    blurb: 'Inspired by the vibrant colours of New Zealand’s native birds.',
     images: [
       'images/hero.webp',
       'images/birds.webp', 
       'images/birds_portrait.webp'
-      
     ],
+        details: ['Original artwork, hand painted in gouache and watercolour on A4 (210 × 297 mm) 300gsm watercolour paper. Unframed.'],
     sizes: { A4: { price: 220, link: 'https://buy.stripe.com/cNibJ17jQ4gL395eC9fjG0b', sold: false, stock: 1 } }
   },
 
 
      'forest-walk': {
-    name: 'Forest Walk Original Artwork', type: 'print', blurb: '',
+    name: 'Forest Walk Original Artwork', type: 'original', 
+    blurb: 'Inspired by an evening walk through Aro Valley, Wellington, when the clouds turned pink.',
     images: [
       'images/wellington_sunset1.webp',
       'images/wellington_sunset2.webp', 
       'images/wellington_sunset3.webp'
       
     ],
+  details: ['Original artwork, hand painted in gouache and watercolour on A4 (210 × 297 mm) 300gsm watercolour paper. Unframed. '],
+
     sizes: { A4: { price: 220, link: 'https://buy.stripe.com/8x29AT33A3cH7plcu1fjG0c', sold: false, stock: 1 } }
   },
 
