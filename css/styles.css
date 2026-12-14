@@ -2786,11 +2786,24 @@ padding-top: 0;
 
 /* change hero image for mobile */
 .hero.parallax {
-  background-image: url("../images/hero0.webp"); /* Replace with your actual hero image */
-}
-  
-  
 
+  display: none;
+
+  /*background-image: url("../images/blue_dream.webp");  Replace with your actual hero image */
+}
+
+
+  /*no Reveal for mobile version*/
+ .reveal,
+  .reveal > *,
+  .animate,
+  .project,
+  .fade-up {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+ 
   h1,
   .hero-content h1 {
     font-size: 2.4rem; /* ~38px */
