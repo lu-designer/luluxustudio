@@ -555,8 +555,9 @@ body.has-banner .navbar { top: var(--banner-h); }
   left: 0;
   width: 100%;                  /* ✅ span full width */
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+    justify-content: flex-start;
+    gap: 0.5rem;
+      align-items: center;
   padding: 0.5rem 4rem;
   backdrop-filter: blur(6px);      /* ✅ optional glassy feel */
   z-index: 1000;                 /* ✅ ensure it's above all sections */
@@ -565,6 +566,11 @@ transition: background 0.3s ease, transform 0.35s ease;
   box-shadow: 0 1px 1px 0 rgba(31, 41, 51, 0.06);
 
 }
+
+  .navbar nav {
+    margin-left: auto;
+  }
+
 
 .navbar.nav-hidden {
   transform: translateY(-100%);
@@ -587,9 +593,11 @@ header {
 
 .logo-image{
 
-  height: 60px;
+  height: 50px;
   width:  auto;
 }
+
+
 
 .navbar ul {
     font-family: "Lora-Regular", "DM Serif Display", serif;
@@ -669,7 +677,7 @@ h1.fade-up {
 /* 🌲 Hero Parallax */
 .hero.parallax {
   position: relative;
-  background-image: url("../images/hero.webp"); /* Replace with your actual hero image */
+  background-image: url("../images/hero0.webp"); /* Replace with your actual hero image */
   background-size: cover;
   background-attachment: fixed;
   background-position: top;
