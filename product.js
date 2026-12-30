@@ -28,7 +28,7 @@ const PRODUCTS = {
     ],
   details: ['Original artwork, hand painted in gouache and watercolour on A4 (210 × 297 mm) 300gsm watercolour paper. Unframed. '],
 
-    sizes: { A4: { price: 220, link: 'https://buy.stripe.com/8x29AT33A3cH7plcu1fjG0c', sold: false, stock: 1 } }
+    sizes: { A4: { price: 220, link: 'https://buy.stripe.com/8x29AT33A3cH7plcu1fjG0c', sold: false, stock: 2 } }
   },
 
   'mushroom-cats': {
@@ -37,7 +37,7 @@ const PRODUCTS = {
        'images/mushroom_cats_wallart.webp',
       'images/mushroom_cats.webp'
     ],
-    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/5kQ8wPgUqcNh3951PnfjG01', sold: false, stock: 1 }, A4: { price: 45, link: 'https://buy.stripe.com/cNicN51ZwfZt7pl3XvfjG02', sold: false, stock: 1 } }
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/5kQ8wPgUqcNh3951PnfjG01', sold: false, stock: 2 }, A4: { price: 45, link: 'https://buy.stripe.com/cNicN51ZwfZt7pl3XvfjG02', sold: false, stock: 2 } }
   },
   'kid-cat-mushroom-snail': {
     name: 'Forest Friends Art Print', type: 'print', blurb: '',
@@ -45,7 +45,7 @@ const PRODUCTS = {
       'images/kid_cat_mushroom_snail_wallart_mockup.webp',
       'images/kid_cat_mushroom_snail.webp'
     ],
-    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/7sY14nbA600vbFB0LjfjG03', sold: false, stock: 1 }, A4: { price: 45, link: 'https://buy.stripe.com/eVq8wP0Vs00v5hd9hPfjG04', sold: false, stock: 1 } }
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/7sY14nbA600vbFB0LjfjG03', sold: false, stock: 2 }, A4: { price: 45, link: 'https://buy.stripe.com/eVq8wP0Vs00v5hd9hPfjG04', sold: false, stock: 2 } }
   },
   'blue-dream': {
     name: 'Blue Dream Art Print', type: 'print', blurb: '',
@@ -53,7 +53,7 @@ const PRODUCTS = {
        'images/blue_dream_wallart_mockup.webp',
       'images/blue_dream.webp'
     ],
-    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/7sY4gz5bI4gL7pldy5fjG05', sold: false, stock: 1 }, A4: { price: 45, link: 'https://buy.stripe.com/9B6dR9bA6fZt8tp9hPfjG06', sold: false, stock: 1 } }
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/7sY4gz5bI4gL7pldy5fjG05', sold: false, stock: 2 }, A4: { price: 45, link: 'https://buy.stripe.com/9B6dR9bA6fZt8tp9hPfjG06', sold: false, stock: 2 } }
   },
   'horse-lady-by-the-lake': {
     name: 'Sunset at Xuan Huong Lake', type: 'print', blurb: '',
@@ -61,7 +61,7 @@ const PRODUCTS = {
        'images/horse_lady_lake_wallart_mockup.webp',
       'images/horse_lady_lake.webp'
     ],
-    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/bJedR9gUq00vaBxgKhfjG07', sold: false, stock: 1 }, A4: { price: 45, link: 'https://buy.stripe.com/7sYcN5cEacNhaBxbpXfjG08', sold: false, stock: 1 } }
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/bJedR9gUq00vaBxgKhfjG07', sold: false, stock: 2 }, A4: { price: 45, link: 'https://buy.stripe.com/7sYcN5cEacNhaBxbpXfjG08', sold: false, stock: 2 } }
   },
 
   'mushroom-forest-cats-bookmarks': {
@@ -80,22 +80,22 @@ const PRODUCTS = {
   'fishies': {
     name: 'Fishies Art Print', type: 'print', blurb: '',
     images: ['images/fishies.webp'],
-    sizes: { A5: { price: 35, link: '', sold: false, stock: 1 } }
+    sizes: { A5: { price: 35, link: '', sold: false, stock: 2 } }
   },
   'cat-and-mushroom-1': {
     name: 'Cat and Mushroom 1 Art Print', type: 'print', blurb: '',
     images: ['images/cat_mushroom_1.webp'],
-    sizes: { A5: { price: 35, link: '', sold: false, stock: 1 } }
+    sizes: { A5: { price: 35, link: '', sold: false, stock: 2 } }
   },
   'zebra': {
     name: 'Zebra Art Print', type: 'print', blurb: '',
     images: ['images/zebra.webp'],
-    sizes: { A5: { price: 35, link: '', sold: false, stock: 1 } }
+    sizes: { A5: { price: 35, link: '', sold: false, stock: 2 } }
   }
 
 };
 
-const SHIPPING = 'Flat $8 shipping within NZ';
+const SHIPPING = 'Flat $6 shipping within NZ (3 to 7 business days) or $10 to Australia (5 to 10 business days)';
 const EMAIL = 'luluxustudio@gmail.com';
 const DIMENSIONS = { A5: '148 × 210 mm', A4: '210 × 297 mm' };
 
@@ -186,8 +186,9 @@ document.addEventListener('DOMContentLoaded', () => {
           'Packed with a thick backing board in a plastic sleeve.'
         ]
       : p.details.slice();
-    lines.push(`${SHIPPING}. Posted within 2 business days; please allow 3 to 10 business days for delivery.`);
-    const ul = root.querySelector('#details');
+const shipping = p.type === 'original' ? 'Free shipping' : SHIPPING;
+lines.push(`${shipping}. Posted within 2 business days; please allow 3 to 10 business days for delivery.`);
+      const ul = root.querySelector('#details');
     ul.innerHTML = '';
     lines.forEach(t => { const li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
     const q = document.createElement('li');

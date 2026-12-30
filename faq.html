@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | Luluxu Studio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Habibi&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo"><a href="index.html"> Luluxu Studio</a></div>
+    <div class="logo"><a href="index.html"> <img class="logo-image" src="images/logo.gif" alt="Luluxu Studio logo"> </a></div>
+
+    <nav>
+      <ul class="navUl">
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="illustration.html">Illustration</a></li>
+      <li><a href="illustration-for-business.html">Portfolio</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="faq.html">Q&A</a></li>
+      <li><a href="contact.html">Contact</a></li>
+
+        <button class="mode-toggle" id="mode-toggle" aria-label="Toggle light/dark mode">
+          <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+            <path d="M21 12.79A9 9 0 0 1 12.21 3a7 7 0 1 0 8.79 9.79z"/>
+          </svg>
+        </button>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h1>Questions &amp; Answers</h1>
+    <p class="faq-intro">
+      Everything you might want to know before ordering. Can’t find your answer?
+      <a href="mailto:luluxustudio@gmail.com">Email me</a> and I’ll get back to you.
+    </p>
+
+    <h2>Ordering and payment</h2>
+
+    <details class="faq-item">
+      <summary>How do I buy something?</summary>
+      <div class="faq-answer">
+        <p>Open a product, choose a size and press Buy. You’ll go to a secure Stripe checkout page where you enter your shipping address and pay. Payments are processed by Stripe, so I never see your card details.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>How do I use a discount code?</summary>
+      <div class="faq-answer">
+        <p>Press “Add promotion code” on the checkout page and enter your code before you pay. Codes can’t be added after the order is placed.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I buy more than one item?</summary>
+      <div class="faq-answer">
+        <!-- CONFIRM: this matches your plan to refund extra shipping by hand -->
+        <p>Each product has its own checkout, so each one is charged its own shipping. If you’d like several items in one parcel, email me before ordering and I’ll arrange combined shipping and refund the difference.</p>
+      </div>
+    </details>
+
+    <h2>Shipping</h2>
+
+    <details class="faq-item">
+      <summary>Where do you ship?</summary>
+      <div class="faq-answer">
+        <p>Currently New Zealand and Australia. If you’d like something sent elsewhere, <a href="mailto:luluxustudio@gmail.com">email me</a> and I’ll see what I can do.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>How much is shipping, and how long does it take?</summary>
+      <div class="faq-answer">
+        <!-- CONFIRM: update these prices and times to match your Stripe shipping rates -->
+        <p><strong>New Zealand:</strong> flat $6 NZD, 3 to 7 business days.</p>
+        <p><strong>Australia:</strong> flat $10 NZD, 5 to 10 business days.</p>
+        <p><strong>Original paintings:</strong> free shipping.</p>
+        <p>Orders are posted within 2 business days, and the delivery times above are counted from the day you order.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Is my order tracked?</summary>
+      <div class="faq-answer">
+        <!-- CONFIRM: tracking and insurance wording must match how you actually post -->
+        <p>Art prints and bookmarks are posted with NZ Post as standard letters, which aren’t tracked. If yours hasn’t arrived after the delivery time above, email me and we’ll sort it out.</p>
+        <p>Original paintings are sent tracked and insured.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Will I have to pay customs or import taxes?</summary>
+      <div class="faq-answer">
+        <p>Any customs duties or import taxes charged on delivery in Australia are the buyer’s responsibility.</p>
+      </div>
+    </details>
+
+    <h2>The artwork</h2>
+
+    <details class="faq-item">
+      <summary>How are the art prints made?</summary>
+      <div class="faq-answer">
+        <p>Each print is made from an artwork I painted by hand with gouache, watercolour and coloured pencil. It’s printed on 300gsm cotton rag paper in A5 (148 × 210 mm) or A4 (210 × 297 mm). Prints are unframed and packed with a thick backing board in a plastic sleeve.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Will the colours match what I see on screen?</summary>
+      <div class="faq-answer">
+        <p>Every screen shows colour a little differently, so the printed colours may vary slightly from what you see online.</p>
+      </div>
+    </details>
+
+
+    <details class="faq-item">
+      <summary>What are the bookmark sets like?</summary>
+      <div class="faq-answer">
+        <p>Each set has 4 bookmarks printed on 300gsm cotton rag paper, and each bookmark measures 50 × 150 mm. In the Mystery Bookmark Set I choose the designs myself, so they’re a surprise.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Are the original paintings framed?</summary>
+      <div class="faq-answer">
+        <p>No. Originals are hand painted in gouache and watercolour on A4 (210 × 297 mm) 300gsm watercolour paper, and they’re sent unframed. Each one is a one-off.</p>
+      </div>
+    </details>
+
+    <h2>Custom work</h2>
+
+    <details class="faq-item">
+      <summary>Do you take commissions?</summary>
+      <div class="faq-answer">
+        <p>Yes. I paint custom artworks by hand in gouache, watercolour and coloured pencil. That could be a pet, a home, a favourite place or a scene from a story that matters to you. We start with a chat, and I send a sketch for your approval before I paint the final piece. <a href="contact.html">Get in touch</a> to start.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Do you make illustrations for businesses?</summary>
+      <div class="faq-answer">
+        <p>Yes, for local cafés, bakeries, bookshops and more: menu covers, posters, loyalty cards, stickers and bookmarks. See examples in the <a href="illustration-for-business.html">portfolio</a>, then <a href="contact.html">contact me</a>.</p>
+      </div>
+    </details>
+
+    <h2>If something goes wrong</h2>
+
+    <details class="faq-item">
+      <summary>What if my order arrives damaged or isn’t what I ordered?</summary>
+      <div class="faq-answer">
+        <!-- CONFIRM: your policy and time limit -->
+        <p>Email me within 7 days of delivery with a photo, and I’ll replace it or refund you.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I return an item if I change my mind?</summary>
+      <div class="faq-answer">
+        <!-- CONFIRM: your returns policy -->
+        <p>Because each piece is made in very small numbers, I can’t accept returns for change of mind. If you’re unsure about a size or colour, ask me before you order and I’m happy to help.</p>
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can I send an item as a gift?</summary>
+      <div class="faq-answer">
+        <!-- CONFIRM: only keep this if you want to offer handwritten notes -->
+        <p>Yes. Enter the recipient’s address as the shipping address at checkout. If you’d like a handwritten note included, <a href="mailto:luluxustudio@gmail.com">email me</a> your message after you order.</p>
+      </div>
+    </details>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <h2>Still have a question?</h2>
+    <p class="cta-description">Get in touch and I’ll reply as soon as I can.</p>
+    <p class="cta-description">&#128231;luluxustudio@gmail.com</p>
+    <a href="contact.html" class="btn secondary2">Contact Me</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <nav class="footer-nav navUl">
+      <a href="illustration.html">Illustration</a>
+      <a href="illustration-for-business.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+
+    <hr class="footer-divider">
+
+    <div class="social-icons">
+      <a href="https://www.instagram.com/luluxustudio/" target="_blank" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://www.youtube.com/@luluxustudio" target="_blank" aria-label="Youtube">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+    </div>
+
+    <p>© 2026 Luluxu Studio. All rights reserved. </p>
+  </footer>
+
+<script>
+const toggleButton = document.getElementById('mode-toggle');
+const sunIcon = document.getElementById('sun-icon');
+const moonIcon = document.getElementById('moon-icon');
+const body = document.body;
+
+if (localStorage.getItem('theme') === 'dark') {
+  body.classList.add('dark-mode');
+  sunIcon.style.display = 'none';
+  moonIcon.style.display = 'block';
+}
+
+toggleButton.addEventListener('click', () => {
+  body.classList.toggle('dark-mode');
+  const isDark = body.classList.contains('dark-mode');
+  if (isDark) {
+    sunIcon.style.display = 'none';
+    moonIcon.style.display = 'block';
+    localStorage.setItem('theme', 'dark');
+  } else {
+    sunIcon.style.display = 'block';
+    moonIcon.style.display = 'none';
+    localStorage.setItem('theme', 'light');
+  }
+});
+</script>
+
+</body>
+</html>
