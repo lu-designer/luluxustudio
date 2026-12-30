@@ -2389,6 +2389,8 @@ padding-top: 0;
   padding: 100px 20px;
    background-color: var(--contact-bg);
   color: var(--contact-text);
+      padding-top: 150px;
+
 }
 
 .contact-container {
@@ -2465,6 +2467,47 @@ padding-top: 0;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
   color: #000;
 
+}
+
+
+/* ================================
+   FAQ PAGE
+================================ */
+.faq {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 8rem 2rem 5rem;
+}
+.faq h1 { font-size: 2.2rem; margin-bottom: 0.75rem; }
+.faq-intro { margin-bottom: 2rem; }
+.faq h2 { font-size: 1.4rem; margin: 2.5rem 0 0.75rem; }
+.faq-intro a, .faq-answer a { text-decoration: underline; }
+
+.faq-item { border-bottom: 1px solid rgba(127, 127, 127, 0.35); }
+.faq-item summary {
+  position: relative;
+  padding: 1.1rem 2rem 1.1rem 0;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 0.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.4rem;
+  font-weight: 400;
+}
+.faq-item[open] summary::after { content: "–"; }
+.faq-item summary:hover { color: var(--link-hover); }
+.faq-answer { padding: 0 0 1.25rem; }
+.faq-answer p { margin-bottom: 0.75rem; }
+
+@media (max-width: 768px) {
+  .faq { padding: 2rem 1.25rem 4rem; }
 }
 
 
@@ -2550,6 +2593,8 @@ padding-top: 0;
     padding: 4rem 2rem;
   }
 }
+
+
 
 /* ===============================
    📱 RESPONSIVE DESIGN (≤900px)
