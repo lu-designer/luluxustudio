@@ -53,7 +53,7 @@ const PRODUCTS = {
        'images/blue_dream_wallart_mockup.webp',
       'images/blue_dream.webp'
     ],
-    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/7sY4gz5bI4gL7pldy5fjG05', sold: false, stock: 2 }, A4: { price: 45, link: 'https://buy.stripe.com/9B6dR9bA6fZt8tp9hPfjG06', sold: false, stock: 2 } }
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/7sY4gz5bI4gL7pldy5fjG05', sold: true, stock: 2 }, A4: { price: 45, link: 'https://buy.stripe.com/9B6dR9bA6fZt8tp9hPfjG06', sold: false, stock: 2 } }
   },
   'horse-lady-by-the-lake': {
     name: 'Sunset at Xuan Huong Lake', type: 'print', blurb: '',
@@ -80,18 +80,70 @@ const PRODUCTS = {
   'fishies': {
     name: 'Fishies Art Print', type: 'print', blurb: '',
     images: ['images/fishies.webp'],
-    sizes: { A5: { price: 35, link: '', sold: false, stock: 2 } }
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/6oUfZhbA6bJdfVR0LjfjG0l', sold: false, stock: 2 } , A4: { price: 45, link: '', sold: true, stock: 0 }}
   },
-  'cat-and-mushroom-1': {
-    name: 'Cat and Mushroom 1 Art Print', type: 'print', blurb: '',
-    images: ['images/cat_mushroom_1.webp'],
-    sizes: { A5: { price: 35, link: '', sold: false, stock: 2 } }
+  'autumn-mushroom-cat': {
+    name: 'Autumn Mushroom Cat Art Print', type: 'print', blurb: '',
+    images: ['images/cat_mushroom_1.webp',
+      'images/autumn-mushroom-cat.webp'
+    ],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/3cI28r9rY9B5395fGdfjG0n', sold: false, stock: 2 } , A4: { price: 45, link: '', sold: true, stock: 0 }}
   },
   'zebra': {
     name: 'Zebra Art Print', type: 'print', blurb: '',
     images: ['images/zebra.webp'],
-    sizes: { A5: { price: 35, link: '', sold: false, stock: 2 } }
-  }
+    sizes: { A5: { price: 35, link: '', sold: false, stock: 2 } , A4: { price: 45, link: '', sold: true, stock: 0 }}
+  },
+
+
+    'leopard': {
+    name: 'Leopard Art Print', type: 'print', blurb: '',
+    images: ['images/leopard.webp'],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/fZueVdbA6bJd9xt51zfjG0f', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+  'sleep-tight': {
+    name: 'Sleep Tight Art Print', type: 'print', blurb: '',
+    images: ['images/sleep_tight.webp'],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/bJe4gz7jQ14zbFB1PnfjG0h', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+  'bookworm': {
+    name: 'Bookworm Art Print', type: 'print', blurb: '',
+    images: ['images/bookworm.webp'],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/bJe7sL6fM9B5fVR79HfjG0i', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+  'window-view': {
+    name: 'Window View Art Print', type: 'print', blurb: '',
+    images: ['images/Window_View_Chiangmai.webp',
+      'images/Window_View_Chiangmai_2.webp'
+    ],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/5kQ7sL5bIfZt4d9dy5fjG0k', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+  'sunset-with-you': {
+    name: 'Sunset with You Art Print', type: 'print', blurb: '',
+    images: ['images/sunset_on_XuanHuongLake_Dalat.webp'],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/28E9ATeMi6oTaBx9hPfjG0g', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+  'chiangmai-university': {
+    name: 'Chiangmai University Art Print', type: 'print', blurb: '',
+    images: ['images/Qiangmai_University.webp'],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/bJe14ngUq3cHcJFbpXfjG0j', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+  'summer-mushroom-cat': {
+    name: 'Summer Mushroom Cat Art Print', type: 'print', blurb: '',
+    images: ['images/cat_mushroom_2.webp'],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/8x29AT33AfZtcJF65DfjG0p', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+  'barber-shop': {
+    name: 'Barber Shop Art Print', type: 'print', blurb: '',
+    images: ['images/Barber_shop.webp'],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/00w4gzcEafZtfVR79HfjG0q', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+  'forest-nap': {
+    name: 'Forest Nap Art Print', type: 'print', blurb: '',
+    images: ['images/forest_nap.webp'],
+    sizes: { A5: { price: 35, link: 'https://buy.stripe.com/dRm28raw27sXdNJ8dLfjG0o', sold: false, stock: 2 }, A4: { price: 45, link: '', sold: true, stock: 0 } }
+  },
+
 
 };
 
