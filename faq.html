@@ -13,42 +13,53 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
   <script defer src="script.js"></script>
+    <link rel="icon" href="/images/browser_icon.webp" type="image/png">
+
 </head>
-<body>
+<body class="has-banner">
 
 
-    <!-- Christmas promo banner -->
+   <!-- Christmas promo banner -->
   <div class="promo-banner" id="promo-banner">
       <span class="promo-line">Now shipping to NZ & Australia 📬 10% off storewide with code: <b>2027 </b> (ends 31 Jan, 2027) 🎉 </span>
     <button type="button" class="promo-banner-close" aria-label="Dismiss banner">&times;</button>
   </div>
 
   <!-- Navbar -->
-  <header class="navbar">
-    <div class="logo"><a href="index.html"> Luluxu Studio</a></div>
-    <div class="logo"><a href="index.html"> <img class="logo-image" src="images/logo.gif" alt="Luluxu Studio logo"> </a></div>
+ <header class="navbar">
+        <!--  <div class="logo"><a href="index.html"> Luluxu Studio</a></div>  -->
+   <div class="logo"><a href="index.html"><img class="logo-image" src="images/logo-img.png" alt="iphone-mockup"></a></div>
+    <div class="logo"><a href="index.html"> <img class="logo-image" src="images/logo.gif" alt="iphone-mockup"> </a></div> 
 
-    <nav>
-      <ul class="navUl">
+
+<nav>
+    <ul class="navUl">
       <li><a href="shop.html">Shop</a></li>
       <li><a href="illustration.html">Illustration</a></li>
       <li><a href="illustration-for-business.html">Portfolio</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="faq.html">Q&A</a></li>
       <li><a href="contact.html">Contact</a></li>
+      <!-- OLD toggle button 
+<button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+  <i class="fa-regular fa-moon"></i>-->
 
-        <button class="mode-toggle" id="mode-toggle" aria-label="Toggle light/dark mode">
-          <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-          </svg>
-          <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
-            <path d="M21 12.79A9 9 0 0 1 12.21 3a7 7 0 1 0 8.79 9.79z"/>
-          </svg>
-        </button>
-      </ul>
-    </nav>
-  </header>
+  <button class="mode-toggle" id="mode-toggle" aria-label="Toggle light/dark mode">
+  <!-- Sun Icon (default for light mode) -->
+  <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="4"/>
+    <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+  </svg>
+
+  <!-- Moon Icon (hidden by default) -->
+  <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+    <path d="M21 12.79A9 9 0 0 1 12.21 3a7 7 0 1 0 8.79 9.79z"/>
+  </svg>
+</button>
+
+    </ul>
+  </nav>
+</header>
 
   <!-- FAQ -->
   <section class="faq">
